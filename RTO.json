@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M471A/M471A.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M471A-Stereo-Input-Module/PINOUTS/M471A.rto144.json",
   "Modules/INPUT-PRE-AMPS/M471C/MANUALS/1979 - M471C - 14 - 4-3.jpg",
   "Modules/INPUT-PRE-AMPS/M471C/MANUALS/1985 - M471C - Stereo Input Module.pdf",
   "Modules/INPUT-PRE-AMPS/M471C/SCHEMATICS/1979 - M471C - 26 - Layout.jpg",
@@ -85,6 +85,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M471A.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M471A-Stereo-Input-Module/PINOUTS/M471A.pins.json"
  }
 }
